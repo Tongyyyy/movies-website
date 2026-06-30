@@ -1,26 +1,42 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --color-cinema-bg: #0d0d0d;
+  --color-cinema-surface: #1a1a1a;
+  --color-cinema-gold: #e2b04a;
+  --color-cinema-text: #f5f0e8;
+  --color-cinema-muted: #8b8478;
+  --color-cinema-border: #2a2a2a;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "DM Sans", "Inter", sans-serif;
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-cinema-bg);
+  color: var(--color-cinema-text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+input, button {
+  font-family: inherit;
+}
+
+::selection {
+  background: rgba(226, 176, 74, 0.3);
+  color: var(--color-cinema-text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
