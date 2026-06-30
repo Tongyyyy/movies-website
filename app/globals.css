@@ -7,9 +7,8 @@
   --color-cinema-text: #f5f0e8;
   --color-cinema-muted: #8b8478;
   --color-cinema-border: #2a2a2a;
-  --font-display: "Playfair Display", Georgia, serif;
-  --font-body: "DM Sans", "Inter", sans-serif;
-  --font-mono: var(--font-geist-mono);
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
 }
 
 * {
@@ -24,7 +23,8 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-input, button {
+input,
+button {
   font-family: inherit;
 }
 
@@ -34,7 +34,9 @@ input, button {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+  *,
+  *::before,
+  *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
